@@ -1,0 +1,138 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #e8f4fc, #daeef8);
+  background-color: aliceblue;
+  padding: 30px 20px;
+  min-height: 100vh;
+}
+
+form {
+  width: 100%;
+  max-width: 580px;
+  margin: 0 auto;
+  animation: fadeUp 0.5s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+fieldset {
+  border: none;
+  border-radius: 14px;
+  padding: 30px 36px;
+  background-color: #ffffff;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+legend {
+  text-align: center;
+  font-weight: 700;
+  font-size: 18px;
+  padding: 0 14px;
+  color: #2880b9;
+  letter-spacing: 0.5px;
+}
+
+p {
+  margin: 12px 0;
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 7px 10px;
+  border: 1.5px solid #cce0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+  border-color: #2880b9;
+}
+
+select {
+  padding: 6px 10px;
+  border: 1.5px solid #cce0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  outline: none;
+}
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #cce0f0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Poppins', sans-serif;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+textarea:focus {
+  border-color: #2880b9;
+}
+
+input[type="submit"] {
+  background: linear-gradient(135deg, #2880b9, #1a5f8a);
+  color: white;
+  border: none;
+  padding: 10px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  box-shadow: 0 4px 12px rgba(40, 128, 185, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(40, 128, 185, 0.5);
+}
+
+.back {
+  margin-top: 14px;
+  background: linear-gradient(135deg, #2880b9, #1a5f8a);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  padding: 0;
+  display: inline-block;
+  box-shadow: 0 4px 12px rgba(40, 128, 185, 0.35);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.back:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(40, 128, 185, 0.5);
+}
+
+.back a {
+  display: inline-block;
+  color: white;
+  text-decoration: none;
+  padding: 9px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+}
